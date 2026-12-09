@@ -4,3 +4,5 @@
 vsc-extension-quickstart.md
 node_modules
 build
+**/*.psd
+.github/**
